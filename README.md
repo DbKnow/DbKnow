@@ -23,7 +23,6 @@ I'm interested in **backend, web and mobile development**, and I enjoy learning 
 <h4>🌱 Currently Learning</h4> 
 <span>
   Always improving my backend development skills and exploring new technologies and software development practices.
-  <img src="">
 </span>
 
 <h4> 🌿 Outside of Tech</h4>
